@@ -7,11 +7,13 @@
 
 [Get the apps](https://github.com/ubiquitty/ubiquitty#install) · [Embed a terminal view](https://github.com/ubiquitty/kit) · [Build with Core](https://github.com/ubiquitty/core)
 
-**100% conformance: 4,532 / 4,532 applicable cases passed, versus about 66% for the next-best tested engine in our recorded comparison.**
+[![Recorded terminal compatibility](https://ubiquitty.org/reports/compatibility.svg)](https://ubiquitty.org/performance/#conformance)
+
+Recorded tests cover terminal controls and Unicode. [Current results and scope](https://ubiquitty.org/performance/#conformance).
 
 **The fastest parser in our comparative benchmarks, as of 7 November 2026.** [Conformance scope](https://github.com/ubiquitty/ubiquitty#conformance) · [Benchmark methods](https://github.com/ubiquitty/ubiquitty#benchmarks)
 
-<sub>libghostty-vt main (cf3a8a659) scored 66.3% in our tests on 12 November 2026. Parser throughput, rendering, latency, and energy are measured separately.</sub>
+<sub>Parser throughput, rendering, latency, and energy are measured separately.</sub>
 
 <a href="https://raw.githubusercontent.com/ubiquitty/ubiquitty/main/Docs/images/opencode-proportional.png"><img src="https://raw.githubusercontent.com/ubiquitty/ubiquitty/main/Docs/images/opencode-proportional.png" width="1000" alt="A native Ubiquitty window connected to a Linux host: OpenCode answers in proportional text beside a deployment dashboard, with an attached-agent badge in the title bar."></a>
 
@@ -29,8 +31,8 @@ Legacy terminal software renders correctly, including double-height text,
 national character sets, protected cells and DEC rectangular screen editing.
 
 Kitty keyboard input, animated Kitty graphics, Sixel, iTerm2 images, OSC 8 links
-and synchronized output are supported by the same engine. The most conformant
-engine in our recorded comparison powers the apps and the libraries.
+and synchronized output are supported by the same engine. The apps and the
+libraries use the same Core engine.
 
 Extended DECPS adds eight musical channels, waveform voices, WAV samples,
 envelopes, filters, reverb and tracker effects. Programs can use it for
